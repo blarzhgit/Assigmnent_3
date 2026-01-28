@@ -38,4 +38,4 @@ while True:
         break
     
     else:
-        print("Perintah tidak dikenal.")
+        print("Perintah salah")
